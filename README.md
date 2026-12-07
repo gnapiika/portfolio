@@ -121,7 +121,7 @@ http://localhost:3000
 
 ### DeepShield – Deepfake Detection Platform
 
-It is an AI-powered web application that detects manipulated images and videos using deep learning techniques.
+It is an AI-powered web application that detects many manipulated images and videos using deep learning techniques.
 
 **GitHub**
 
