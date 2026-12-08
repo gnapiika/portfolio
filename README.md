@@ -135,7 +135,7 @@ https://deep-shield-deepfake-detection.vercel.app/
 
 ### Personal Portfolio Website
 
-A premium developer portfolio built with Next.js and Tailwind CSS to showcase my projects, skills, and achievements.
+A premium developer portfolio built with Next.js and Tailwind CSS to showcase my projects, skills, and many achievements.
 
 ---
 
