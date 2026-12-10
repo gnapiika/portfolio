@@ -197,4 +197,4 @@ Thank you!
 
 ## License
 
-This project is open source and available under the **MIT License**.
+This project is a open source and available under the **MIT License**.
