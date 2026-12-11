@@ -103,7 +103,7 @@ cd portfolio
 npm install
 ```
 
-### Start the development server
+### Starting the development server
 
 ```bash
 npm run dev
