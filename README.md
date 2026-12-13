@@ -154,7 +154,7 @@ It is a premium developer portfolio built with Next.js and Tailwind CSS to showc
 
 ## About Me
 
-I'm a Computer Science Engineering student who is very passionate about building secure and intelligent software.
+I'm a Computer Science Engineering student who is passionate about building secure and intelligent software.
 
 My interests include:
 
