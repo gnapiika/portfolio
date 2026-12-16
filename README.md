@@ -121,7 +121,7 @@ http://localhost:3000
 
 ### DeepShield – Deepfake Detection Platform
 
-It is an AI-powered web application that detects many manipulated images and videos using deep learning techniques.
+It is an AI-powered web application that detects manipulated images and videos using deep learning techniques.
 
 **GitHub**
 
@@ -135,7 +135,7 @@ https://deep-shield-deepfake-detection.vercel.app/
 
 ### Personal Portfolio Website
 
-It is a premium developer portfolio built with Next.js and Tailwind CSS to showcase my projects, skills, and many achievements.
+It is a premium developer portfolio built with Next.js and Tailwind CSS to showcase my projects, skills, and achievements.
 
 ---
 
