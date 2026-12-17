@@ -109,7 +109,7 @@ npm install
 npm run dev
 ```
 
-Open your browser and visit:
+Open your browser and visit this:
 
 ```
 http://localhost:3000
