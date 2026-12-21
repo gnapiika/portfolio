@@ -25,7 +25,7 @@ https://deep-shield-deepfake-detection.vercel.app/
 - Soft pastel pink theme
 - Smooth animations
 - Fully responsive
-- Hero section with profile image
+- Hero section with profile images
 - About section
 - Skills showcase
 - Featured Projects
