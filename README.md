@@ -161,6 +161,7 @@ My interests include:
 - Cybersecurity
 - Artificial Intelligence
 - Full Stack Development
+- Data Science
 - Game Development
 
 I enjoy learning modern technologies and building real-world projects that combines creativity, security, and innovation.
