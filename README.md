@@ -1,6 +1,6 @@
 # Gnapika Reddy – Personal Portfolio
 
-It is a very modern, responsive, and animated personal portfolio website showcasing my projects, my technical skills, and experience in **Cybersecurity, Artificial Intelligence, Full Stack Development and Game Development**.
+It is a very modern, responsive, and animated personal portfolio website showcasing my projects, my technical skills, and experience in **Cybersecurity, Artificial Intelligence, Full Stack Development, Data Science and Game Development**.
 
 It is built with a premium UI inspired by modern portfolio designs, featuring smooth animations, glassmorphism, and a much cleaner user experience.
 
